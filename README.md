@@ -1,3 +1,14 @@
+# Recipe Finder
+
+Поиск рецептов по ингредиентам на React с интеграцией внешнего API.
+
+## Демо
+https://sparkly-macaron-2abf70.netlify.app/
+
+## Стек
+React, JavaScript, CSS
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
