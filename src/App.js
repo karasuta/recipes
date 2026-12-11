@@ -3,9 +3,10 @@ import video from './food.mp4';
 import './App.css';
 import MyRecipesComponent from './MyRecipesComponent';
 
+const My_id = process.env.REACT_APP_EDAMAM_ID;
+const My_key = process.env.REACT_APP_EDAMAM_KEY;
+
 function App() {
-  const My_id = process.env.REACT_APP_EDAMAM_ID;
-  const My_key = process.env.REACT_APP_EDAMAM_KEY;
   const [mySearch, setMySearch]=useState("");
   const [myRecipes, setMyRecipes]=useState([]);
   const[wordSubmitted,setWordSubmitted]=useState('avocado');
